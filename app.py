@@ -29,3 +29,10 @@ def dang_ky(ma_lop, ma_sv):
             item["ds_sv"].append(ma_sv)
             return True
     return False
+if __name__ == "__main__":
+    print("Đăng ký lớp kỹ năng")
+    print("ĐK hợp lệ L01:", dang_ky("L01", "SV01"))
+    print("ĐK hợp lệ L01:", dang_ky("L01", "SV02"))
+    print("ĐK trùng SV:", dang_ky("L01", "SV01"))
+    print("ĐK quá sĩ số:", dang_ky("L01", "SV03"))
+    print("ĐK sai mã lớp:", dang_ky("L99", "SV03"))
