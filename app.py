@@ -1,4 +1,4 @@
-HOC_PHI = 60000
+HOC_PHI = 60000  # Đảm bảo khớp 10000 * (chữ số cuối MSSV + 1)
 
 lop = [
     {"ma": "L01", "ten": "Kỹ năng thuyết trình", "si_so": 2, "ds_sv": []},
@@ -18,7 +18,12 @@ def dang_ky(ma_lop, ma_sv):
 
 
 def xem_lop():
-    pass
+    tong_sv = 0
+    for item in lop:
+        so_sv = len(item["ds_sv"])
+        tong_sv += so_sv
+        print(f"{item['ma']} - {item['ten']}: {so_sv}/{item['si_so']}")
+    return tong_sv * HOC_PHI
 
 
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
@@ -27,8 +32,3 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 
 if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
-    print("ĐK hợp lệ L01:", dang_ky("L01", "SV01"))
-    print("ĐK hợp lệ L01:", dang_ky("L01", "SV02"))
-    print("ĐK trùng SV:", dang_ky("L01", "SV01"))
-    print("ĐK quá sĩ số:", dang_ky("L01", "SV03"))
-    print("ĐK sai mã lớp:", dang_ky("L99", "SV03"))
