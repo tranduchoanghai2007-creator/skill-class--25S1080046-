@@ -49,3 +49,13 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 
 if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
+    dang_ky("L01", "SV01")
+    dang_ky("L01", "SV02")
+    dang_ky("L03", "SV03")
+    dang_ky("L03", "SV04")
+
+    print("Chuyển hợp lệ L01 -> L02:", chuyen_lop("SV01", "L01", "L02"))
+    print("Chuyển vào lớp đầy L01 -> L03:", chuyen_lop("SV02", "L01", "L03"))
+    print("Chuyển SV không có ở lớp cũ:", chuyen_lop("SV99", "L01", "L02"))
+    print("Chuyển trùng lớp hiện tại:", chuyen_lop("SV01", "L02", "L02"))
+    print("Tổng học phí:", xem_lop())
