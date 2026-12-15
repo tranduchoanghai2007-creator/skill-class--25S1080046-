@@ -32,3 +32,8 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 
 if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
+    dang_ky("L01", "SV01")
+    dang_ky("L01", "SV02")
+    dang_ky("L02", "SV03")
+    tong_thu = xem_lop()
+    print("Tổng học phí đã thu:", tong_thu)
